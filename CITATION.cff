@@ -1,0 +1,50 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《傷寒論文字攷》及續篇四冊（伊藤鳳山，千葉大學附屬圖書館亥鼻分館，國書 300054849） / Shōkanron mojikō and Supplement — Philological Notes on the Shanghan lun (1851, 1853)",
+  "doi": "10.5281/zenodo.25429524",
+  "version": "0.1.0",
+  "date-released": "2026-12-20",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "中醫史",
+    "History of Chinese medicine",
+    "漢方醫學",
+    "Kampo medicine",
+    "東亞醫學",
+    "East Asian medicine",
+    "醫學術語",
+    "Medical terminology",
+    "古籍校勘",
+    "Textual criticism",
+    "訓詁學",
+    "Philology",
+    "漢文訓讀",
+    "Kanbun kundoku",
+    "書籍史",
+    "History of the book",
+    "江戶時代",
+    "Edo period",
+    "傷寒論",
+    "Shanghan lun",
+    "張仲景",
+    "Zhang Zhongjing",
+    "伊藤鳳山",
+    "Itō Hōzan",
+    "數位人文",
+    "Digital humanities"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300054849-shokanron-mojiko",
+  "license": "CC-BY-4.0"
+}
