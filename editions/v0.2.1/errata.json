@@ -1,0 +1,52 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25430626",
+  "concept_doi": "10.5281/zenodo.25429523",
+  "base_archive_sha256": "605c8308ed3de0a6cb4dbdcf9e368204844309174d0b881643ae4dd42c36a3a4",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 18,
+      "unit": "018L05",
+      "start": 42,
+      "end": 43,
+      "before": "爲",
+      "after": "為",
+      "decision": "採用",
+      "reason": "頂部為點撇，折筆之下有點，無分開的爪頭，據這一處存「為」。",
+      "source_image_sha256": "aa4bff25ac8088878dc8893c73ebd92c6ab36f6bcfcce9fe3fa0f4f1c0cfa2d5",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054849/v4/CBUL/CBUL-10452/CBUL-10452-00017.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1458,
+        860,
+        1652,
+        3009
+      ],
+      "bbox_image_sha256": "aa4bff25ac8088878dc8893c73ebd92c6ab36f6bcfcce9fe3fa0f4f1c0cfa2d5"
+    },
+    {
+      "id": "C002",
+      "frame": 139,
+      "unit": "139L07",
+      "start": 18,
+      "end": 19,
+      "before": "爲",
+      "after": "為",
+      "decision": "採用",
+      "reason": "頂部為點撇，折筆之下有點，無分開的爪頭，據這一處存「為」。",
+      "source_image_sha256": "5c4366cbb6cd1e5931000e51e704d8677b7c784f1af435a318e5e00c9ef731a9",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054849/v4/CBUL/CBUL-10452/CBUL-10452-00138.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1124,
+        847,
+        1318,
+        2992
+      ],
+      "bbox_image_sha256": "5c4366cbb6cd1e5931000e51e704d8677b7c784f1af435a318e5e00c9ef731a9"
+    }
+  ]
+}
